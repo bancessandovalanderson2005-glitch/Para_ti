@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      padding: 20px;
+    }
+    #contenido {
+      display: none;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Ingresa la fecha</h2>
+<input type="password" id="clave" placeholder="DD/MM/AAAA">
+<button onclick="verificar()">Entrar</button>
+
+<div id="contenido">
+  <h3> respondeme, te nesesito</h3>
+  <p>Cesia, por qué me has echo daño, por qué, no lo puedo aguantar, no soy tan fuerte:(  prometiste que no me arias daño, me lo prometiste, no quiero y no acepto esta realidad, no quierooo, yo quiero estar contigo, pero has matado todas mis esperanzas con tus palabras, estoy sufriendo más de lo que te imaginas, me levanté y me llegó ese mensaje que me mató, Cesia por qué permitiste que me acostumbré a ti, la última vez que nos vimos ya sabías verdad, por eso lloraste?? Ya sabías que iba a pasar ésto, yo estaba dispuesto a esperarte, aunque sin vernos, yo te lo dije, hasta el tiempo necesario para poder estar contigo, yo no necesitaba que tú familia me aceptará, yo quería ir a vivir a un lugar contigo, por qué tiene que ser haci, por qué, es haci de injusta la vida, tus palabras me dañaron, no se que pasará con mi vida, no lo sé, no creo volver a querer una chica como a ti, Cesia por qué lo hiciste, yo si quería ese "juntos para siempre", Cesia estoy sufriendo, en verdad que esto me duele mucho, prometiste que no me arias daño, que estarías juntos pase lo que pase, por lo menos lo recuerdas??
+Mataste todas mis esperanzas, estoy sufriendo como no te lo imaginas, verdaderamente yo te amo, y podria decir que yo te protegería con mi vida 
+ Cesia dejame verte por última vez, nesesito llorar y decirte muchas cosas, aunque después cada quien por su lado, aunque después seamos desconocidos...Cesia, una última vez, no importa el día, el mes, pero quiero volver a besarte y abrazarte por última, después de ello, prometo dejarte en paz, prometo intentar olvidarme de ti, y claro está que eso no será posible...
+  </p>
+</div>
+
+<script>
+function verificar() {
+  let clave = document.getElementById("clave").value;
+  if (clave === "19062021") {
+    document.getElementById("contenido").style.display = "block";
+  } else {
+    alert("Fecha incorrecta");
+  }
+}
+</script>
+
+</body>
+</html>
